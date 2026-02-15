@@ -1,0 +1,12 @@
+.venv/
+rag_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+backend_uvicorn.log
+backend_uvicorn.err.log
+
+# Local vector database artifacts (can be rebuilt from data/faq.txt)
+chroma_db/

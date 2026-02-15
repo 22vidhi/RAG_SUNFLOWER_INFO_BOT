@@ -1,0 +1,80 @@
+Q: What is the company name?
+A: The company name is The Sunflower Lab.
+
+Q: What type of company is The Sunflower Lab?
+A: The Sunflower Lab is a technology services company focused on AI-powered automation and digital transformation.
+
+Q: What does The Sunflower Lab do?
+A: The Sunflower Lab helps businesses automate workflows, improve decision-making, and increase productivity using AI systems.
+
+Q: Is The Sunflower Lab an AI-first company?
+A: Yes, The Sunflower Lab positions itself as an AI-first organization that builds intelligent automation solutions.
+
+Q: What are the core services offered by The Sunflower Lab?
+A: The core services include AI agents, process automation, generative AI solutions, data analytics, and digital product development.
+
+Q: Does The Sunflower Lab develop AI agents?
+A: Yes, The Sunflower Lab builds intelligent AI agents that automate repetitive tasks and assist businesses.
+
+Q: What can AI agents built by The Sunflower Lab do?
+A: Their AI agents can automate tasks, interpret data, improve response time, and act like virtual teammates.
+
+Q: Does The Sunflower Lab build chatbots?
+A: Yes, The Sunflower Lab develops AI-powered chatbots and conversational AI systems.
+
+Q: Does The Sunflower Lab build voice agents?
+A: Yes, The Sunflower Lab develops AI voice agents that handle calls and customer interactions.
+
+Q: What is intelligent process automation?
+A: Intelligent process automation combines traditional RPA with AI to handle complex and cognitive workflows.
+
+Q: What automation tools does The Sunflower Lab use?
+A: They use Power Automate, low-code platforms, and UiPath integrations.
+
+Q: Does The Sunflower Lab offer generative AI solutions?
+A: Yes, The Sunflower Lab provides generative AI solutions including chatbots and NLP-based systems.
+
+Q: What NLP services does The Sunflower Lab provide?
+A: They develop Natural Language Processing tools for conversational AI and intelligent document processing.
+
+Q: What data services does The Sunflower Lab offer?
+A: The Sunflower Lab provides data consulting, Power BI dashboards, Azure Synapse integration, and Databricks solutions.
+
+Q: Does The Sunflower Lab build Power BI dashboards?
+A: Yes, they create Power BI dashboards for business intelligence and reporting.
+
+Q: What cloud platforms does The Sunflower Lab use for analytics?
+A: They use Azure-based platforms such as Azure Synapse and Databricks.
+
+Q: Does The Sunflower Lab develop web applications?
+A: Yes, The Sunflower Lab builds web applications as part of digital product development.
+
+Q: Does The Sunflower Lab build mobile applications?
+A: Yes, they develop mobile applications for businesses.
+
+Q: What industries does The Sunflower Lab serve?
+A: They serve industries including manufacturing, healthcare, finance, and enterprise sectors.
+
+Q: How does The Sunflower Lab help businesses reduce costs?
+A: They reduce costs by automating repetitive processes and improving operational efficiency.
+
+Q: What is agentic automation?
+A: Agentic automation refers to AI-driven automation systems that adapt to goals and handle complex workflows.
+
+Q: Does The Sunflower Lab provide intelligent document processing?
+A: Yes, they offer intelligent document processing solutions using AI and NLP.
+
+Q: What awards has The Sunflower Lab received?
+A: The Sunflower Lab has been recognized as Clutch Top AI Company 2024 and Inc. 5000 Honoree.
+
+Q: What business benefits does The Sunflower Lab provide?
+A: They improve productivity, automate workflows, reduce manual effort, and generate actionable insights from data.
+
+Q: Does The Sunflower Lab provide digital transformation services?
+A: Yes, digital transformation is one of their core focus areas.
+
+Q: What is AI?
+A: AI stands for Artificial Intelligence, which enables systems to perform tasks that typically require human intelligence.
+
+Q: What is Machine Learning?
+A: Machine Learning is a subset of AI that allows systems to learn from data and improve over time.
